@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Functions and Scope</title>
+</head>
+<body>
+
+<h1>Check Console for Output</h1>
+
+<script>
+
+    // User-defined function
+    function greet(name) {
+        console.log("Hello " + name);
+    }
+
+    // Function call (invoke)
+    greet("Student");
+    greet("Friend");
+
+    // Scope demonstration
+
+    var a = 10;      // Global scope
+    let b = 20;      // Block scope
+    const c = 30;    // Block scope (cannot change)
+
+    console.log("Outside block:");
+    console.log(a);
+    console.log(b);
+    console.log(c);
+
+    {
+        var a = 100;     // var changes global value
+        let b = 200;     // let works only inside block
+        const c = 300;  // const works only inside block
+
+        console.log("Inside block:");
+        console.log(a);
+        console.log(b);
+        console.log(c);
+    }
+
+    console.log("After block:");
+    console.log(a);     // changed
+    console.log(b);     // original
+    console.log(c);     // original
+
+</script>
+
+</body>
+</html>

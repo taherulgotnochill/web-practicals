@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM Manipulation Example</title>
+  <style>
+    .highlight {
+      color: blue;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>JavaScript DOM Manipulation</h2>
+
+  <div id="container">
+    <p id="oldPara">Old Paragraph</p>
+  </div>
+
+  <button onclick="manipulate()">Click Me</button>
+
+  <script>
+    function manipulate() {
+      const container = document.getElementById("container");
+
+      // 1. CREATE ELEMENT
+      const newPara = document.createElement("p");
+      newPara.textContent = "New paragraph created";
+
+      // 2. APPEND CHILD
+      container.appendChild(newPara);
+
+      // 3. MODIFY CHILD
+      newPara.className = "highlight";
+      newPara.style.fontSize = "18px";
+
+      // 4. REPLACE CHILD
+      const oldPara = document.getElementById("oldPara");
+      const replacedPara = document.createElement("p");
+      replacedPara.textContent = "Paragraph replaced";
+      container.replaceChild(replacedPara, oldPara);
+
+      // 5. REMOVE CHILD (after 2 seconds)
+      setTimeout(() => {
+        newPara.remove();
+      }, 2000);
+    }
+  </script>
+
+</body>
+</html>

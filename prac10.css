@@ -1,0 +1,39 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Main container using div */
+.container {
+    width: 70%;
+    margin: 30px auto;
+    background-color: white;
+    border: 2px solid #ccc;
+}
+
+/* Header div */
+.header {
+    background-color: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Content div */
+.content {
+    padding: 20px;
+}
+
+/* Span for inline styling */
+.highlight {
+    color: darkred;
+    font-weight: bold;
+}
+
+/* Footer div */
+.footer {
+    background-color: #ddd;
+    text-align: center;
+    padding: 10px;
+}

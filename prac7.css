@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaeaea;
+}
+
+/* AI Box Styling */
+.ai-box {
+    width: 500px;
+
+    /* Background Image */
+    background-image: url("https://images.unsplash.com/photo-1581090700227-1e37b190418e");
+    background-size: cover;
+    background-position: center;
+
+    /* Box Model */
+    padding: 25px;
+    margin: 60px auto;
+
+    /* Border */
+    border: 3px solid #0a3d62;
+    border-radius: 12px;
+
+    /* Text */
+    color: white;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.ai-box h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.ai-box p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.ai-box ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.ai-box ul li {
+    margin-bottom: 8px;
+}

@@ -1,0 +1,33 @@
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* 2. ID Selector */
+#main-heading {
+    color: darkblue;
+    text-align: center;
+    margin: 20px;
+}
+
+/* 3. Class Selector */
+.info {
+    color: green;
+    font-size: 16px;
+    margin: 15px;
+}
+
+/* 4. Descendant Selector */
+.container p {
+    color: brown;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* 5. Group Selector */
+h3,
+p {
+    color: purple;
+}

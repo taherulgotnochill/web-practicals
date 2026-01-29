@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+<h1>Registration Form</h1>
+
+<form onsubmit="return validateForm()">
+
+    Name:
+    <input type="text" id="name" oninput="checkName()"><br><br>
+
+    Email:
+    <input type="text" id="email"><br><br>
+
+    Age:
+    <input type="number" id="age"><br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<script>
+
+    function checkName() {
+        let name = document.getElementById("name").value;
+
+        if (name.length < 3) {
+            alert("Name must be at least 3 characters long");
+        }
+    }
+
+    function validateForm() {
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let age = document.getElementById("age").value;
+
+        if (name == "") {
+            alert("Name is required");
+            return false;
+        }
+
+        if (email == "") {
+            alert("Email is required");
+            return false;
+        }
+
+        if (age == "" || age <= 0) {
+            alert("Please enter valid age");
+            return false;
+        }
+
+        alert("Form submitted successfully!");
+        return true;
+    }
+
+</script>
+
+</body>
+</html>

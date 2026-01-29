@@ -1,0 +1,82 @@
+/* Base styles – Mobile First */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-size: 1rem;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+.header {
+    background-color: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.header h1 {
+    font-size: 6vw;
+    /* flexible unit */
+}
+
+/* Content */
+.content {
+    padding: 1rem;
+}
+
+.card {
+    background-color: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+}
+
+.card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 1rem;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #ddd;
+    font-size: 0.9rem;
+}
+
+/* 📱 Tablet view (min-width: 600px) */
+@media (min-width: 600px) {
+    .content {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .card {
+        width: 33.33%;
+    }
+
+    .header h1 {
+        font-size: 3rem;
+    }
+}
+
+/* 💻 Desktop view (min-width: 992px) */
+@media (min-width: 992px) {
+    body {
+        font-size: 1.1rem;
+    }
+
+    .content {
+        max-width: 80%;
+        margin: auto;
+    }
+}

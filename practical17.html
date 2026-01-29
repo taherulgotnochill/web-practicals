@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Listener Example</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .box {
+      width: 300px;
+      margin: 20px auto;
+      padding: 20px;
+      border: 2px solid #333;
+      background-color: #e0f7fa;
+      cursor: pointer;
+    }
+
+    .active {
+      background-color: #0a3d62;
+      color: white;
+    }
+
+    input {
+      padding: 10px;
+      width: 250px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 15px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript Event Listeners</h1>
+
+  <!-- Mouse Event Element -->
+  <div id="box" class="box">
+    Hover or Click Me
+  </div>
+
+  <!-- Keyboard Event -->
+  <input type="text" id="inputBox" placeholder="Type something here">
+
+  <br>
+
+  <!-- Buttons -->
+  <button id="addBtn">Add Click Event</button>
+  <button id="removeBtn">Remove Click Event</button>
+
+  <script>
+    const box = document.getElementById("box");
+    const inputBox = document.getElementById("inputBox");
+    const addBtn = document.getElementById("addBtn");
+    const removeBtn = document.getElementById("removeBtn");
+
+    // Function for click event
+    function toggleBox() {
+      box.classList.toggle("active");
+    }
+
+    // Mouse events
+    box.addEventListener("mouseover", () => {
+      box.innerText = "Mouse Over";
+    });
+
+    box.addEventListener("mouseout", () => {
+      box.innerText = "Hover or Click Me";
+    });
+
+    // Keyboard event
+    inputBox.addEventListener("keydown", (event) => {
+      console.log("Key pressed:", event.key);
+    });
+
+    // Add click event
+    addBtn.addEventListener("click", () => {
+      box.addEventListener("click", toggleBox);
+      alert("Click event added");
+    });
+
+    // Remove click event
+    removeBtn.addEventListener("click", () => {
+      box.removeEventListener("click", toggleBox);
+      alert("Click event removed");
+    });
+  </script>
+
+</body>
+</html>
