@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Taherul — Portfolio</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="portfolio.css" />
+  <link  rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
@@ -18,13 +18,19 @@
     <div class="brand">
       <span class="logo-glow"></span>
       <h1 class="brand-name">Taherul</h1>
+      <button id="themeToggle" aria-label="Toggle theme" class="theme-toggle-desktop">🌗</button>
     </div>
-    <nav class="links">
+    <button id="hamburger" aria-label="Toggle menu" class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="links" id="navLinks">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
-      <button id="themeToggle" aria-label="Toggle theme">🌗</button>
+      <button id="themeToggle-mobile" aria-label="Toggle theme" class="theme-toggle-mobile">🌗</button>
     </nav>
   </header>
 

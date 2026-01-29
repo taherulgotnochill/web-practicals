@@ -1,13 +1,36 @@
 // Theme toggle
 const html = document.documentElement;
-const toggle = document.getElementById('themeToggle');
-toggle.addEventListener('click', () => {
+const toggleDesktop = document.getElementById('themeToggle');
+const toggleMobile = document.getElementById('themeToggle-mobile');
+
+function toggleTheme() {
   const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   html.setAttribute('data-theme', next);
   localStorage.setItem('theme', next);
-});
+}
+
+toggleDesktop.addEventListener('click', toggleTheme);
+toggleMobile.addEventListener('click', toggleTheme);
+
 const saved = localStorage.getItem('theme');
 if (saved) html.setAttribute('data-theme', saved);
+
+// Mobile menu toggle
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navLinks.classList.toggle('active');
+});
+
+// Close menu when clicking on a link
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    navLinks.classList.remove('active');
+  });
+});
 
 // Year
 document.getElementById('year').textContent = new Date().getFullYear();
